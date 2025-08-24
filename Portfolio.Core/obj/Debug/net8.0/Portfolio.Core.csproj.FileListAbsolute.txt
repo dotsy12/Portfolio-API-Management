@@ -1,0 +1,12 @@
+D:\cSharp\Portfolio\Portfolio.Core\bin\Debug\net8.0\Portfolio.Core.deps.json
+D:\cSharp\Portfolio\Portfolio.Core\bin\Debug\net8.0\Portfolio.Core.dll
+D:\cSharp\Portfolio\Portfolio.Core\bin\Debug\net8.0\Portfolio.Core.pdb
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.AssemblyInfoInputs.cache
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.AssemblyInfo.cs
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.csproj.CoreCompileInputs.cache
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.dll
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\refint\Portfolio.Core.dll
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.pdb
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\ref\Portfolio.Core.dll
+D:\cSharp\Portfolio\Portfolio.Core\obj\Debug\net8.0\Portfolio.Core.csproj.AssemblyReference.cache

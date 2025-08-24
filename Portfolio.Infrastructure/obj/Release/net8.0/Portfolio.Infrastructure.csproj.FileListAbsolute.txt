@@ -1,0 +1,17 @@
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Infrastructure.deps.json
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Infrastructure.runtimeconfig.json
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Infrastructure.dll
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Infrastructure.pdb
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Core.dll
+D:\cSharp\Portfolio\Portfolio.Infrastructure\bin\Release\net8.0\Portfolio.Core.pdb
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.csproj.AssemblyReference.cache
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.AssemblyInfoInputs.cache
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.AssemblyInfo.cs
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.csproj.CoreCompileInputs.cache
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfoli.D1057275.Up2Date
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.dll
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\refint\Portfolio.Infrastructure.dll
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.pdb
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\Portfolio.Infrastructure.genruntimeconfig.cache
+D:\cSharp\Portfolio\Portfolio.Infrastructure\obj\Release\net8.0\ref\Portfolio.Infrastructure.dll
